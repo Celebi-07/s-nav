@@ -1,0 +1,70 @@
+/* Genel Sayfa Düzeni */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Tablo Tasarımı */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+th { background-color: #333; color: white; }
+
+/* 3. ADIM: Akıllı Renklendirme (Stok durumuna göre) */
+.stok-dusuk {
+    background-color: #ff4d4d !important; /* Kırmızı */
+    color: white;
+}
+
+.stok-normal {
+    background-color: #2ecc71 !important; /* Yeşil */
+    color: white;
+}
+
+/* Görsel Boyutu */
+img {
+    width: 60px;
+    height: 60px;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+/* Form ve Arama Inputları */
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover { background-color: #2980b9; }

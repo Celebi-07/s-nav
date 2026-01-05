@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ürün Yönetim Paneli</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Akıllı Kafe Stok Panali</h2>
+
+        <div class="search-box">
+            <input type="text" id="aramaInput" placeholder="Ürün adı ile ara..." onkeyup="tabloyuFiltrele()">
+        </div>
+
+        <table id="urunTablosu">
+            <thead>
+                <tr>
+                    <th>Görsel</th>
+                    <th>Ürün Adı</th>
+                    <th>Kategori</th>
+                    <th>Stok</th>
+                </tr>
+            </thead>
+            <tbody id="tabloGövdesi">
+            </tbody>
+        </table>
+
+        <hr>
+
+        <div class="form-box">
+    <h3>Yeni Ürün Ekle</h3>
+    <div class="form-group">
+        <input type="text" id="yeniAd" placeholder="Ürün Adı">
+        <input type="text" id="yeniKategori" placeholder="Kategori">
+        <input type="number" id="yeniStok" placeholder="Stok Miktarı">
+        <button onclick="urunEkle()">Ürünü Listeye Ekle</button>
+    </div>
+</div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
